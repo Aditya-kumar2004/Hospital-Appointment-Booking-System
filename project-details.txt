@@ -10,3 +10,5 @@ Main Modules:
 4. Patient Login
 
 Project Status: In Progress
+Version: 1.0
+Development Team: Hospital Software Team
