@@ -1,0 +1,12 @@
+Project Name: Hospital Appointment Booking System
+
+Project Objective:
+To develop an online platform for booking hospital appointments.
+
+Main Modules:
+1. Patient Registration
+2. Doctor Availability
+3. Appointment Booking
+4. Patient Login
+
+Project Status: In Progress
